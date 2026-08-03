@@ -4,7 +4,7 @@ addonTable.splitEventTitleFormatByLocale["ruRU"] = "%s - Событие %d"
 local L = LibStub("AceLocale-3.0"):NewLocale(addonName, "ruRU")
 if not L then return end
 -- Translator ZamestoTV
-L["Forga's Guild Calendar"] = "Гильдейский календарь Forga"
+L["Forga's Guild Calendar"] = "Forga's Guild Calendar"
 L["Raid Announcement"] = "Объявление о рейде"
 L["Resize"] = "Изменить размер"
 L["Preview"] = "Предпросмотр"
